@@ -694,4 +694,14 @@ export const EN: Record<string, string> = {
 
   // Xưởng sản xuất
   'Trễ hạn': 'Overdue',
+
+  // Excel đơn hàng hằng ngày
+  'Đã bật xuất Excel đơn hàng hằng ngày': 'Daily order Excel export turned on',
+  'Đã tắt xuất Excel đơn hàng hằng ngày': 'Daily order Excel export turned off',
+  'Excel đơn hàng hằng ngày': 'Daily order Excel',
+  'Xuất Excel danh sách đơn hàng mỗi ngày': 'Export the order list to Excel every day',
+  'Sau mỗi ngày làm việc, tự lưu file Excel đơn hàng, phiếu giao và lệnh sản xuất của ngày đó cạnh bản sao lưu. Giữ {n} bản gần nhất. Mở được bằng Excel hoặc Google Sheets mà không cần phần mềm.': "After each working day, an Excel file of that day's sales orders, delivery notes and work orders is saved next to the backups. The latest {n} files are kept. It opens in Excel or Google Sheets without this software.",
+  'Tải về': 'Download',
+  'Tên file không hợp lệ': 'Invalid file name',
+  'Chưa có file nào. File của một ngày được tạo sau khi ngày đó kết thúc (ngày không có đơn thì không tạo file).': "No files yet. A day's file is created after that day ends (no file is created for a day without orders).",
 };
