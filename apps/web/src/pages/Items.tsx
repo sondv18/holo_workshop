@@ -133,7 +133,10 @@ function LotList({ kind, q }: { kind: string; q: string }) {
   const list = useQuery({ queryKey: ['items', 'lots', qs], queryFn: () => api.get<LotDto[]>(`/lots?${qs}`) });
   return (
     <>
-      <Switch checked={all} onChange={setAll} label={t('Gồm cả lô đã hết')} />
+      <label className="flex items-center gap-2 text-sm">
+        <Switch checked={all} onChange={setAll} label={t('Gồm cả lô đã hết')} />
+        <span>{t('Gồm cả lô đã hết')}</span>
+      </label>
       {list.isLoading ? (
         <Loading />
       ) : !list.data?.length ? (
@@ -314,7 +317,10 @@ function ItemForm({ item, onClose }: { item: ItemDto | null; onClose: () => void
         <Field label={t('Ghi chú')} className="sm:col-span-2">
           <Textarea rows={2} value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} />
         </Field>
-        <Switch checked={f.active} onChange={(v) => setF({ ...f, active: v })} label={t('Đang dùng')} />
+        <label className="flex items-center gap-2 text-sm">
+          <Switch checked={f.active} onChange={(v) => setF({ ...f, active: v })} label={t('Đang dùng')} />
+          <span>{t('Đang dùng')}</span>
+        </label>
       </div>
     </Modal>
   );

@@ -162,7 +162,10 @@ function StageForm({ s, onClose }: { s: StageDto | null; onClose: () => void }) 
         <Field label={t('Năng lực khi không có máy (phút / ngày)')}>
           <Input type="number" min={0} value={f.manualCapacityMin || ''} onChange={n('manualCapacityMin')} />
         </Field>
-        <Switch checked={f.isQc} onChange={(v) => setF({ ...f, isQc: v })} label={t('Công đoạn kiểm tra chất lượng (cần quyền kiểm tra)')} />
+        <label className="flex items-center gap-2 text-sm">
+          <Switch checked={f.isQc} onChange={(v) => setF({ ...f, isQc: v })} label={t('Công đoạn kiểm tra chất lượng (cần quyền kiểm tra)')} />
+          <span>{t('Công đoạn kiểm tra chất lượng (cần quyền kiểm tra)')}</span>
+        </label>
         <Switch checked={f.active} onChange={(v) => setF({ ...f, active: v })} label={t('Đang dùng')} />
       </div>
     </Modal>
