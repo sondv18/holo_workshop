@@ -19,7 +19,7 @@ using System.Windows.Forms;
 [assembly: AssemblyProduct("HOLO Workshop")]
 [assembly: AssemblyDescription("Quan ly xuong san xuat: BOM, lenh san xuat, kho theo lo, gia thanh - GPL-3.0-or-later")]
 [assembly: AssemblyCopyright("HOLO Workshop contributors - GPL-3.0-or-later")]
-[assembly: AssemblyInformationalVersion("0.1.6")]
+[assembly: AssemblyInformationalVersion("0.1.7")]
 
 namespace WorkshopHoloAI
 {

@@ -1,6 +1,6 @@
 {
   "name": "holo-workshop",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": true,
   "type": "module",
   "description": "HOLO Workshop - quản lý xưởng sản xuất nhỏ: định mức BOM có phiên bản, công đoạn và máy, kế hoạch và kiểm vật tư, lệnh sản xuất, cấp vật tư theo lô, sản lượng đạt / lỗi / làm lại, kiểm tra chất lượng, nhập kho, truy xuất lô, giá thành thực tế so định mức, dở dang, đơn hàng và giao hàng. Chạy một máy (Windows) hoặc máy chủ VPS.",
